@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Factory - Missão Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-decoration"></div>
+
+    <main class="game-container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <div>
+                    <h1>ECO FACTORY</h1>
+                    <p>A Missão Sustentável</p>
+                </div>
+            </div>
+
+            <div class="level-badge" id="levelBadge">
+                FASE 01
+            </div>
+        </header>
+
+        <section class="intro" id="intro">
+            <div class="intro-icon">🏭</div>
+
+            <h2>O planeta precisa de você!</h2>
+
+            <p>
+                Uma indústria está causando impactos ambientais.
+                Sua missão é resolver desafios, tomar decisões
+                inteligentes e transformar essa fábrica em um
+                exemplo de sustentabilidade!
+            </p>
+
+            <div class="intro-features">
+                <span>⭐ Ganhe pontos</span>
+                <span>❤️ Preserve suas vidas</span>
+                <span>🌎 Salve o planeta</span>
+            </div>
+
+            <button class="main-button" onclick="startGame()">
+                COMEÇAR MISSÃO 🚀
+            </button>
+        </section>
+
+        <section class="game-screen hidden" id="gameScreen">
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span>⭐</span>
+                    <div>
+                        <small>PONTOS</small>
+                        <strong id="score">0</strong>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <span>❤️</span>
+                    <div>
+                        <small>VIDAS</small>
+                        <strong id="lives">❤️❤️❤️</strong>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <span>🔥</span>
+                    <div>
+                        <small>SEQUÊNCIA</small>
+                        <strong id="streak">0</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span id="phaseName">♻️ Separação de resíduos</span>
+                    <span id="questionNumber">1/8</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="question-card">
+
+                <div class="challenge-tag" id="challengeTag">
+                    DESAFIO AMBIENTAL
+                </div>
+
+                <div class="question-emoji" id="questionEmoji">
+                    ♻️
+                </div>
+
+                <h2 id="question">
+                    Carregando desafio...
+                </h2>
+
+                <p class="question-description" id="description">
+                    Escolha a melhor alternativa!
+                </p>
+
+                <div class="options" id="options"></div>
+
+                <div id="feedback" class="feedback hidden"></div>
+
+                <button id="nextButton" class="main-button hidden"
+                    onclick="nextQuestion()">
+                    PRÓXIMO DESAFIO ➜
+                </button>
+
+            </div>
+
+            <div class="tip">
+                💡 <strong>Dica:</strong> Pense sempre nos impactos
+                que as atividades industriais causam no meio ambiente!
+            </div>
+
+        </section>
+
+        <section class="result-screen hidden" id="resultScreen">
+
+            <div class="result-icon" id="resultIcon">🏆</div>
+
+            <h2 id="resultTitle">Missão concluída!</h2>
+
+            <p id="resultMessage"></p>
+
+            <div class="final-score">
+                <small>SUA PONTUAÇÃO FINAL</small>
+                <strong id="finalScore">0</strong>
+                <span>pontos</span>
+            </div>
+
+            <div class="result-details">
+                <div>
+                    <strong id="correctAnswers">0</strong>
+                    <small>Acertos</small>
+                </div>
+
+                <div>
+                    <strong id="wrongAnswers">0</strong>
+                    <small>Erros</small>
+                </div>
+
+                <div>
+                    <strong id="finalLives">0</strong>
+                    <small>Vidas restantes</small>
+                </div>
+            </div>
+
+            <div class="achievement" id="achievement">
+                🌱 Guardião do Planeta
+            </div>
+
+            <button class="main-button" onclick="startGame()">
+                JOGAR NOVAMENTE 🔄
+            </button>
+
+        </section>
+
+        <footer>
+            <p>🌎 ECO FACTORY | Pequenas atitudes, grandes transformações.</p>
+            <small>Projeto educativo sobre Meio Ambiente Industrial</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
